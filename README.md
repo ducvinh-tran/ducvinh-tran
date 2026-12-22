@@ -6,7 +6,7 @@ I work on trustworthy AI: testing whether reliability scores, out-of-distributio
 
 - Advisor: Assoc. Prof. Huỳnh Quyết Thắng (SICT, HUST)
 - Mentor: Assoc. Prof. Nguyễn Việt Anh (IOIT, VAST)
-- [vinh.td225538@sis.hust.edu.vn](mailto:vinh.td225538@sis.hust.edu.vn)
+- [Google Scholar](https://scholar.google.com/citations?user=HxattX4AAAAJ) · [vinh.td225538@sis.hust.edu.vn](mailto:vinh.td225538@sis.hust.edu.vn)
 
 ## Published
 
